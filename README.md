@@ -1,6 +1,6 @@
 # Hi, I’m Ayoub 👋
 
-### .NET Software Engineer · Backend Developer
+### .NET & React Software Engineer · Backend oriented
 
 I’m a curious software engineer with four years of experience building and maintaining business applications in enterprise environments.
 
