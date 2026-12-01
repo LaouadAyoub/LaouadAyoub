@@ -10,7 +10,7 @@ I care about understanding the systems I work on, making thoughtful technical de
 
 ## Selected work
 
-- [AyShort](https://github.com/LaouadAyoub/AyShort) — URL shortener built with ASP.NET Core and React/TypeScript, using hexagonal architecture and vertical slices. Features PostgreSQL persistence, automated tests and GitHub Actions CI. The interface creates short links with loading and error feedback; the API also supports custom aliases, expiration and access statistics. [Live demo](https://app.ayshort.cc/).
+- [AyShort](https://github.com/LaouadAyoub/AyShort) — URL shortener built with ASP.NET Core and React/TypeScript, plus a C# MCP server enabling compatible AI clients to create links. Uses hexagonal architecture, PostgreSQL/EF Core, a Redis cache adapter and GitHub Actions CI, with deployment on Vercel, Render and Neon. Developed through an AI-assisted workflow combining focused issues, automated tests and PR reviews, with reusable agent instructions and skills. [Live demo](https://app.ayshort.cc/).
   
 - [MealGenius](https://github.com/LaouadAyoub/MealGenius) — AI-assisted meal-planning app built with ASP.NET Core and React. Generates personalised meals using OpenAI, with background processing, PostgreSQL, Azure Blob Storage, Stripe payments and transactional email. [Live preview](https://mealgenius-ayoub.vercel.app/).
 
